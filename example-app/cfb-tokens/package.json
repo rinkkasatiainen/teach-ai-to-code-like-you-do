@@ -1,0 +1,12 @@
+{
+  "name": "cfb-tokens",
+  "version": "0.1.0",
+  "description": "Design tokens + stylesheets (CSS only), organised by Atomic layer. A library, not a capability. Loaded via <link>, not JS import.",
+  "style": "./styles.css",
+  "exports": {
+    ".": "./styles.css",
+    "./styles.css": "./styles.css",
+    "./css/*": "./css/*"
+  },
+  "license": "MIT"
+}

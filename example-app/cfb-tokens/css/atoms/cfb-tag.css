@@ -1,0 +1,113 @@
+/* =============================================================
+   Atom - <cfb-tag> / .cfb-tag
+   A small coloured badge used on session cards.
+
+   LAYER 1 of the colour split (see cfb-session-categorization/cfb-label.js):
+   this file — cfb-tokens — is the single owner of *what each colour token is*.
+   The design-system atom (<cfb-tag>) only consumes a token name; Session
+   Categorization only maps a label → a token name. Neither knows these values.
+
+   Colour tokens: red | orange | green | blue | purple
+   ============================================================= */
+
+:root {
+    --cfb-tag-red-bg:       #ffebe9;
+    --cfb-tag-red-border:   #ffaba5;
+    --cfb-tag-red-text:     #cf1322;
+
+    --cfb-tag-orange-bg:    #fff7e6;
+    --cfb-tag-orange-border:#ffd591;
+    --cfb-tag-orange-text:  #d46b08;
+
+    --cfb-tag-green-bg:     #f6ffed;
+    --cfb-tag-green-border: #b7eb8f;
+    --cfb-tag-green-text:   #389e0d;
+
+    --cfb-tag-blue-bg:      #e6f7ff;
+    --cfb-tag-blue-border:  #91d5ff;
+    --cfb-tag-blue-text:    #096dd9;
+
+    --cfb-tag-purple-bg:    #f9f0ff;
+    --cfb-tag-purple-border:#d3adf7;
+    --cfb-tag-purple-text:  #531dab;
+}
+
+.cfb-tag {
+    display:          inline-block;
+    padding:          0.125rem var(--space-1);
+    border-radius:    0.75rem;
+    font-size:        var(--text-xs);
+    font-weight:      500;
+    border:           0.0625rem solid var(--cfb-border);
+    background-color: var(--cfb-bg-card);
+    color:            var(--cfb-text);
+}
+
+.cfb-tag--red {
+    background-color: var(--cfb-tag-red-bg);
+    border-color:     var(--cfb-tag-red-border);
+    color:            var(--cfb-tag-red-text);
+}
+
+.cfb-tag--orange {
+    background-color: var(--cfb-tag-orange-bg);
+    border-color:     var(--cfb-tag-orange-border);
+    color:            var(--cfb-tag-orange-text);
+}
+
+.cfb-tag--green {
+    background-color: var(--cfb-tag-green-bg);
+    border-color:     var(--cfb-tag-green-border);
+    color:            var(--cfb-tag-green-text);
+}
+
+.cfb-tag--blue {
+    background-color: var(--cfb-tag-blue-bg);
+    border-color:     var(--cfb-tag-blue-border);
+    color:            var(--cfb-tag-blue-text);
+}
+
+.cfb-tag--purple {
+    background-color: var(--cfb-tag-purple-bg);
+    border-color:     var(--cfb-tag-purple-border);
+    color:            var(--cfb-tag-purple-text);
+}
+
+/* Removable variant: the × lives inside the pill (see cfb-tag.js).
+   It inherits the pill's text colour, so it reads as part of the tag. */
+.cfb-tag--removable {
+    display:     inline-flex;
+    align-items: center;
+    gap:         0.25em;
+    /* trim the trailing padding so the × doesn't push the pill wide */
+    padding-right: 0.375rem;
+}
+
+.cfb-tag__remove {
+    display:         inline-flex;
+    align-items:     center;
+    justify-content: center;
+    background:       none;
+    border:           none;
+    padding:          0;
+    width:            1em;
+    height:           1em;
+    font-size:        1em;
+    line-height:      1;
+    color:            inherit;
+    cursor:           pointer;
+    border-radius:    50%;
+    opacity:          0.6;
+    transition:       opacity 0.1s, background 0.1s;
+}
+
+.cfb-tag__remove:hover {
+    opacity:    1;
+    background: rgba(0, 0, 0, 0.12);
+}
+
+.cfb-tag__remove:focus-visible {
+    outline:        1.5px solid currentColor;
+    outline-offset: 1px;
+    opacity:        1;
+}

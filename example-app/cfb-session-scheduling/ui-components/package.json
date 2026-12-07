@@ -1,0 +1,24 @@
+{
+  "name": "cfb-session-scheduling",
+  "version": "0.1.0",
+  "description": "Session Scheduling capability (UI). Reads the schedule (conference name, rooms, days). Exports a Shell module; receives an HttpClient by injection.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "web-test-runner \"test/**/*.test.js\" --node-resolve --config test/web-test-runner.config.mjs",
+    "test:watch": "web-test-runner \"test/**/*.test.js\" --node-resolve --watch --config test/web-test-runner.config.mjs",
+    "test:manual": "web-test-runner \"test/**/*.test.js\" --node-resolve --config test/web-test-runner.config.mjs --manual"
+  },
+  "devDependencies": {
+    "@web/test-runner": "^0.19.0",
+    "@web/dev-server-import-maps": "^0.2.1",
+    "chai": "^5.2.0",
+    "cfb-fetch-mocks": "^0.1.0",
+    "cfb-session-scheduling-contracts": "^0.1.0",
+    "cfb-testing-utils": "^0.1.0"
+  },
+  "license": "MIT"
+}

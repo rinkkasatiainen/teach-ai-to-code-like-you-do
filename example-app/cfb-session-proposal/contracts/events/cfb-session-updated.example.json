@@ -1,0 +1,15 @@
+{
+  "event": "cfb-session-updated",
+  "bubbles": true,
+  "composed": true,
+  "detail": {
+    "id": "s-003",
+    "title": "Contract Testing in Practice (updated)",
+    "day": 1,
+    "room": "Room B",
+    "tags": [{ "label": "Testing", "color": "purple" }],
+    "attendees": [],
+    "sessionType": "talk",
+    "_type": "cfb-session-updated"
+  }
+}

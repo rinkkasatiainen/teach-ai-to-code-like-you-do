@@ -1,0 +1,9 @@
+{
+  "event": "cfb-sessions-loaded",
+  "bubbles": true,
+  "composed": true,
+  "detail": {
+    "eventId": "codefreeze-2025",
+    "updatedAt": 1736931600000
+  }
+}

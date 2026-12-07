@@ -1,0 +1,22 @@
+{
+  "name": "cfb-example-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CodeFreeze Board — the whole app as an npm workspace of cfb-* capability and library packages. No build step: the browser resolves packages via the import map in index.html; workspaces exist for tooling and cross-package tests.",
+  "type": "module",
+  "workspaces": [
+    "cfb-shell",
+    "cfb-fetch/client",
+    "cfb-fetch/mocks",
+    "cfb-design-system",
+    "cfb-tokens",
+    "cfb-*/ui-components",
+    "cfb-*/contracts",
+    "testing-utils"
+  ],
+  "scripts": {
+    "start": "http-server  -o -c-1",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "license": "MIT"
+}

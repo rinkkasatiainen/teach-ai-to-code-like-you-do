@@ -1,0 +1,7 @@
+/* =============================================================
+   CodeFreeze Board - stylesheet entry point
+   All rules live under css/ organised by Atomic Design layer.
+
+   Atoms → Molecules → Organisms → Templates
+   ============================================================= */
+@import 'css/styles.css';

@@ -1,0 +1,24 @@
+{
+  "name": "cfb-session-lifecycle",
+  "version": "0.1.0",
+  "description": "Session Lifecycle capability (UI). Live session updates over a WebSocket. Exports a Shell module.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "web-test-runner \"test/**/*.test.js\" --node-resolve --config test/web-test-runner.config.mjs",
+    "test:watch": "web-test-runner \"test/**/*.test.js\" --node-resolve --watch",
+    "test:manual": "web-test-runner \"test/**/*.test.js\" --node-resolve --config test/web-test-runner.config.mjs --manual",
+    "test:specific": "web-test-runner --files=test/**/*${PATTERN:-${npm_config_pattern:-*}}*.test.js --node-resolve --config test/web-test-runner.config.mjs"
+  },
+  "devDependencies": {
+    "@web/dev-server-import-maps": "^0.2.1",
+    "@web/test-runner": "^0.19.0",
+    "chai": "^5.2.0",
+    "cfb-session-lifecycle-contracts": "^0.1.0",
+    "cfb-testing-utils": "^0.1.0"
+  },
+  "license": "MIT"
+}

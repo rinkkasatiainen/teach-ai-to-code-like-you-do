@@ -1,0 +1,9 @@
+{
+  "event": "cfb-session-removed",
+  "bubbles": true,
+  "composed": true,
+  "detail": {
+    "sessionId": "s-002",
+    "_type": "cfb-session-removed"
+  }
+}

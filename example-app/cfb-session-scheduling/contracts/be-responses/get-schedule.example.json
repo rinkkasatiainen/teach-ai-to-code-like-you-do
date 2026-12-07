@@ -1,0 +1,31 @@
+{
+  "eventId": "codefreeze-2025",
+  "name": "CodeFreeze 2025",
+  "days": [
+    {
+      "index": 0,
+      "label": "Day 1"
+    },
+    {
+      "index": 1,
+      "label": "Day 2"
+    }
+  ],
+  "rooms": [
+    "Main Hall",
+    "Room A",
+    "Room B"
+  ],
+  "updatedAt": "2026-01-15T09:00:00.000Z",
+  "_links": {
+    "self": {
+      "href": "/api/schedule/codefreeze-2025"
+    },
+    "sessions": {
+      "href": "/api/sessions/codefreeze-2025"
+    },
+    "live-updates": {
+      "href": "ws://localhost:3001/ws/sessions/codefreeze-2025"
+    }
+  }
+}

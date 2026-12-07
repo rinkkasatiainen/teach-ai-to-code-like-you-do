@@ -1,0 +1,76 @@
+{
+  "_links": {
+    "self": {
+      "href": "/api/sessions/codefreeze-2025"
+    },
+    "schedule": {
+      "href": "/api/schedule/codefreeze-2025"
+    },
+    "live-updates": {
+      "href": "ws://localhost:3001/ws/sessions/codefreeze-2025"
+    }
+  },
+  "_embedded": {
+    "sessions": [
+      {
+        "id": "s-001",
+        "title": "Opening Keynote",
+        "day": 0,
+        "room": "Main Hall",
+        "tags": [
+          {
+            "label": "Keynote",
+            "color": "blue"
+          }
+        ],
+        "attendees": [
+          {
+            "initials": "AS",
+            "name": "Aki Salmi"
+          }
+        ],
+        "sessionType": "keynote",
+        "_links": {
+          "self": {
+            "href": "/api/sessions/codefreeze-2025/s-001"
+          },
+          "collection": {
+            "href": "/api/sessions/codefreeze-2025"
+          },
+          "schedule": {
+            "href": "/api/schedule/codefreeze-2025"
+          }
+        }
+      },
+      {
+        "id": "s-002",
+        "title": "Testing Web Components",
+        "day": 1,
+        "room": "Room A",
+        "tags": [
+          {
+            "label": "Testing",
+            "color": "purple"
+          },
+          {
+            "label": "Frontend",
+            "color": "green"
+          }
+        ],
+        "attendees": [],
+        "sessionType": "talk",
+        "_links": {
+          "self": {
+            "href": "/api/sessions/codefreeze-2025/s-002"
+          },
+          "collection": {
+            "href": "/api/sessions/codefreeze-2025"
+          },
+          "schedule": {
+            "href": "/api/schedule/codefreeze-2025"
+          }
+        }
+      }
+    ]
+  }
+}

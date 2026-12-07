@@ -1,0 +1,12 @@
+{
+  "name": "cfb-testing-utils",
+  "version": "0.1.0",
+  "description": "Shared browser test helpers for CodeFreeze Board capability packages (fixture, waits, builders, FakeWebSocket).",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./chai-helpers.js": "./chai-helpers.js"
+  },
+  "license": "MIT"
+}

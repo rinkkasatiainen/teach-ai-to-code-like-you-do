@@ -1,0 +1,31 @@
+{
+  "name": "cfb-fetch-mocks",
+  "version": "0.1.0",
+  "description": "Contract-tested MockHttpClient for cfb-fetch. Capabilities import this as a devDependency and inject it into Shell modules — never MSW.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "npm run test:contract:mock && npm run test:contract:real",
+    "test:contract:mock": "web-test-runner test/http-client.contract.test.js --node-resolve --config test/web-test-runner.config.mjs",
+    "test:contract:real": "web-test-runner test/http-client.contract.test.js --node-resolve --config test/web-test-runner.real.config.mjs",
+    "test:watch": "web-test-runner test/http-client.contract.test.js --node-resolve --config test/web-test-runner.config.mjs --watch",
+    "test:manual": "web-test-runner test/http-client.contract.test.js --node-resolve --config test/web-test-runner.real.config.mjs --manual"
+  },
+  "devDependencies": {
+    "cfb-fetch": "^0.1.0",
+    "chai": "^5.2.0",
+    "msw": "^2.7.0",
+    "@web/dev-server-import-maps": "^0.2.1",
+    "@web/test-runner": "^0.19.0"
+  },
+  "msw": {
+    "workerDirectory": [
+      ".",
+      ""
+    ]
+  },
+  "license": "MIT"
+}

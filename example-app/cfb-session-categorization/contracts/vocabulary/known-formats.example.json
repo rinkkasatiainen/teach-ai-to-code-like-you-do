@@ -1,0 +1,6 @@
+[
+  { "format": "Talk",           "emoji": "💬" },
+  { "format": "Workshop",       "emoji": "🔧" },
+  { "format": "Keynote",        "emoji": "🎤" },
+  { "format": "Lightning Talk", "emoji": "⚡" }
+]

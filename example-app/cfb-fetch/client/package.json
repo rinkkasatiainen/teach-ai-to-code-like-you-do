@@ -1,0 +1,11 @@
+{
+  "name": "cfb-fetch",
+  "version": "0.1.0",
+  "description": "Authenticated HTTP transport (the HttpClient implementation) for the CodeFreeze Board. Injected by the composition root; never imported by a capability.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "license": "MIT"
+}

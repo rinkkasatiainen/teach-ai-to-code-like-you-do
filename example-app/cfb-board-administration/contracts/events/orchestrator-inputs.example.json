@@ -1,0 +1,17 @@
+{
+  "description": "DOM events the board orchestrator listens for. These names are the coordination contract; the orchestrator imports no capability, it only reacts to these bubbling events.",
+  "listensTo": [
+    {
+      "event": "cfb-schedule-loaded",
+      "detail": { "eventId": "codefreeze-2025", "updatedAt": 1736931600000 }
+    },
+    {
+      "event": "cfb-sessions-loaded",
+      "detail": { "eventId": "codefreeze-2025", "updatedAt": 1736931600000 }
+    },
+    {
+      "event": "cfb-sessions-backend-updated",
+      "detail": { "eventId": "codefreeze-2025", "updatedAt": 1736931600000 }
+    }
+  ]
+}

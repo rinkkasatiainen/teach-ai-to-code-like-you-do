@@ -1,0 +1,18 @@
+{
+  "event": "cfb-session-updated",
+  "bubbles": true,
+  "composed": true,
+  "detail": {
+    "eventId": "codefreeze-2025",
+    "session": {
+      "id": "s-002",
+      "title": "Testing Web Components (updated)",
+      "day": 1,
+      "room": "Room A",
+      "tags": [{ "label": "Testing", "color": "purple" }],
+      "attendees": [],
+      "sessionType": "talk"
+    },
+    "_type": "cfb-session-updated"
+  }
+}

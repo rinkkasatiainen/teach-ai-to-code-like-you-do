@@ -1,0 +1,28 @@
+{
+  "name": "cfb-session-discovery-contracts",
+  "version": "0.1.0",
+  "description": "Published wire contracts for Session Discovery: schemas, builders, and example JSON for the backend read model and DOM events.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./builders/*": "./builders/*",
+    "./schemas/*": "./schemas/*",
+    "./events/*": "./events/*",
+    "./be-responses/*": "./be-responses/*"
+  },
+  "scripts": {
+    "test": "web-test-runner \"test/**/*.contract.test.js\" --node-resolve --config test/web-test-runner.config.mjs"
+  },
+  "dependencies": {
+    "cfb-testing-utils": "^0.1.0"
+  },
+  "peerDependencies": {
+    "chai": "^5.2.0"
+  },
+  "devDependencies": {
+    "@web/test-runner": "^0.19.0",
+    "chai": "^5.2.0"
+  },
+  "license": "MIT"
+}
