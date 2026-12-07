@@ -173,8 +173,8 @@ Describe the qualities that make it good, as guidance another developer or an AI
 when writing NEW code here. Cover structure, naming, boundaries, data flow, error handling and tests,
 whatever actually matters in this code. For each quality, point to a concrete example (file and line).
 
-Write it in the docs/ folder using the Diátaxis framework. Be specific yet succint.
-```
+Write it in the docs/ folder using the Diátaxis framework. 
+``
 
 Read what it wrote. Don't fix it yet.
 
@@ -222,15 +222,14 @@ If the documentation is too long, or reads as too obviously AI-generated, ask th
 #### A description is a guess until you test it
 
 In Loop 1 you wrote down what makes the reference code good. You don't know yet whether that description changes what
-an agent writes. To find out, you need a control - and you already have one: your cold baseline from Connections is the
-same task run *without* the docs. Now you run it *with* them.
+an agent writes. To find out, you need a control: the same task, once without the description and once with it.
 
 This loop covers the second half of the loop: **Experiment** and **Encode**.
 
-| Step           | Question                           | In this loop                                                                      |
-|----------------|------------------------------------|-----------------------------------------------------------------------------------|
-| **Experiment** | Does my description actually hold? | Build one feature again, now with the docs, and compare to baseline. Update docs. |
-| **Encode**     | Can an agent use what we learned?  | Turn what held, and what you found missing, into a skill folder                   |
+| Step           | Question                           | In this loop                                                       |
+|----------------|------------------------------------|--------------------------------------------------------------------|
+| **Experiment** | Does my description actually hold? | Build one feature twice, without and with the docs, and compare    |
+| **Encode**     | Can an agent use what we learned?  | Turn what held, and what you found missing, into a skill folder    |
 
 The comparison is where tacit knowledge shows up again. When you look at the agent's code and think *"we would never do
 it like that"*, you know something the description doesn't say yet. Write it down. That sentence is what you encode.
@@ -263,7 +262,7 @@ backend. [`backend-code/docs/`](./backend-code/docs/) describes the backend as i
 Work on your own branch, `teach-ai/<your-name>` (not the `-baseline` branch from Connections). Make sure `yarn install`
 has been run in both `example-app/` and `backend-code/`, and open your agent in this folder.
 
-#### 2. Run the same prompt, as in Connections.
+#### 2. Run the same prompt, in parallel, ~12 min
 
 Now with addition to 'Read docs/ first and follow it, both for frontend and backend.'
 
